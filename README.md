@@ -28,7 +28,7 @@ When you switch from GPT to Kimi, the new model knows nothing about you. You hav
 
 ## Quick Start
 
-*Note: This is an early MVP. Currently supports Kimi export. More renderers coming soon.*
+*Note: This is an early MVP. Supports Kimi, ChatGPT, Claude, and Generic formats.*
 
 1. Clone the repo and install dependencies:
    ```bash
